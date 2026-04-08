@@ -9,9 +9,9 @@ We are Brain-Troopers, a team of solid creative developers driven by a deep pass
 |--------|--------|----------------|----------------|------------|------------------------|
 | Ganesh Venu | Backend Dev, Distributed Systems, ML | Likes tennis, violin | Gain experience building software | Easily motivated by food :) | ganeshve |
 | Josh Joseph | Data Processing, Backend, ML, AI Research | Likes communicating with teammates | Game development | Wonkiest sleep schedule | joshjo |
-| Nathan Elias (eliasn) | OpenProcessing, JavaScript, Python, Blender (a little), Godot (a little), Procreate, Clip Studio Paint | Watermelon head | Unity and VR/AR | Sleepy, hungry, never done VR/AR | meganliu |
-| Alyssa Ong (aiong)| Blender, Unity, Houdini, C#, Python | Likes art, is a bunny | Game design and prototyping | Sleeps 10+ hours | mran24 |
-| Arjun Inamdar (arjun05)| Blender, Unity, Houdini, C#, Python | Likes art, is a bunny | Game design and prototyping | Sleeps 10+ hours | mran24 |
+| Nathan Elias | OpenClaw, Claude Code, python | Communicating with teammates | Improve on creating product documents | Always late, sleepy | eliasn |
+| Alyssa Ong | C++, C, PyTorch, Kubernetes, Go, Python | Likes art, music, boba, outdoors | Gain experience building software | binge-watching shows| aiong |
+| Arjun Inamdar | MCP, Python, Networking | Love to build software | Improve technical abilities in building robust software | Sleeps 10+ hours | arjun05 |
 
 ## Theme
-
+Wavin' Flag : https://www.youtube.com/watch?v=WTJSt4wP2ME
