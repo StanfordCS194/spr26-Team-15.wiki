@@ -1,21 +1,22 @@
 # Welcome to Brain-Trooper's Wiki!
+We are Brain-Troopers, a team of solid creative developers driven by a deep passion for coding and a deep commitment to excellence and quality. We build elegant, robust software with rigorous standards, and ensure every product is both innovative and polished.
 
-<p align="center">
+<p>
   <img src="https://github.com/user-attachments/assets/ba2b8210-a5fa-4e1d-88d4-b1cc06f66008" alt="Brain-Troopers Logo" width="220" />
 </p>
 
 ## Synopsis
-We are Brain-Troopers, a team of solid creative developers driven by a deep passion for coding and a deep commitment to excellence and quality. We build elegant, robust software with rigorous standards, and ensure every product is both innovative and polished.
+We are aiming to build an AWS-related product that helps customers run real-time inference via accessing state-of-the-art foundation models at low latency and cost to the user. We hope this product helps to drive further innovation in the ML/AI space to drive costs lower, improve LLM reasoning, and boost margins for our clients.
 
 ## Team Member Matrix & Contact
 
 | Member | Skills | Personal Traits | Desired Growth | Weaknesses | Email (@stanford.edu) |
 |--------|--------|----------------|----------------|------------|------------------------|
 | <p><strong>Ganesh Venu</strong><br><img src="https://github.com/user-attachments/assets/897276c3-e911-4265-9735-784588a55317" alt="Ganesh Venu" width="120"></p> | Backend Dev, Distributed Systems, ML | Likes tennis, violin | Gain experience building software | Easily motivated by food :) | ganeshve |
-| <p><strong>Josh Joseph</strong><br><img src="https://github.com/user-attachments/assets/a7b9f200-ac5c-404a-858b-bc2bbc15efa5" alt="Josh Joseph" width="120"></p> | Data Processing, Backend, ML, AI Research | Likes communicating with teammates | Game development | Wonkiest sleep schedule | joshjo |
-| <p><strong>Nathan Elias</strong><br><img src="https://github.com/user-attachments/assets/f0853978-dd44-43e2-8a86-20aac84d0c4c" alt="Nathan Elias" width="120"></p> | OpenClaw, Claude Code, Python | Communicating with teammates | Improve on creating product documents | Always late, sleepy | eliasn |
+| <p><strong>Josh Joseph</strong><br><img src="https://github.com/user-attachments/assets/a7b9f200-ac5c-404a-858b-bc2bbc15efa5" alt="Josh Joseph" width="120"></p> | Data Processing, Backend, ML, AI Research | Likes singing, hiking outdoors, flying | Game development | Wonkiest sleep schedule | joshjo |
+| <p><strong>Nathan Elias</strong><br><img src="https://github.com/user-attachments/assets/f0853978-dd44-43e2-8a86-20aac84d0c4c" alt="Nathan Elias" width="120"></p> | OpenClaw, Claude Code, Python | Likes watching basketball and march madness | Improve on creating product documents | Always late, sleepy | eliasn |
 | <p><strong>Alyssa Ong</strong><br><img src="https://github.com/user-attachments/assets/0152f5ce-fb34-49c9-99b5-b528e3af96ab" alt="Alyssa Ong" width="120"></p> | C++, C, PyTorch, Kubernetes, Go, Python | Likes art, music, boba, outdoors | Gain experience building software | Binge-watching shows | aiong |
-| <p><strong>Arjun Inamdar</strong><br><img src="https://github.com/user-attachments/assets/69d1b939-976f-47ef-9331-7e501d658b7f" alt="Arjun Inamdar" width="120"></p> | MCP, Python, Networking | Loves to build software | Improve technical abilities in building robust software | Sleeps 10+ hours | arjun05 |
+| <p><strong>Arjun Inamdar</strong><br><img src="https://github.com/user-attachments/assets/69d1b939-976f-47ef-9331-7e501d658b7f" alt="Arjun Inamdar" width="120"></p> | MCP, Python, Networking | Likes to build software, go on hikes | Improve technical abilities in building robust software | Sleeps 10+ hours | arjun05 |
 
 ## Theme
 [Wavin' Flag](https://www.youtube.com/watch?v=WTJSt4wP2ME)
