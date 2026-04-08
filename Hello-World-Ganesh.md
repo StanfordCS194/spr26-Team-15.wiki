@@ -1,1 +1,1 @@
-Sidebar page
+Wiki Page
