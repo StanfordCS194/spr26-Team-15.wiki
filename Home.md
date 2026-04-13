@@ -8,6 +8,10 @@ We are Brain-Troopers, a team of solid creative developers driven by a deep pass
 ## Synopsis
 We are aiming to build an AWS-related product that helps customers run real-time inference via accessing state-of-the-art foundation models at low latency and cost to the user. We hope this product helps to drive further innovation in the ML/AI space to drive costs lower, improve LLM reasoning, and boost margins for our clients.
 
+## PRD Doc
+
+[Current PRD Doc](https://docs.google.com/document/d/1qcUGxG8V0NCjoZfFDlBGLKftN6Q7ye5ZOV37q1EMHa4/edit?tab=t.0)
+
 ## Team Member Matrix & Contact
 
 | Member | Skills | Personal Traits | Desired Growth | Weaknesses | Email (@stanford.edu) |
