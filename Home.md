@@ -16,6 +16,23 @@ We are aiming to build an AWS-related product that helps customers run real-time
 
 [Current Customer Discovery Summary](https://docs.google.com/document/d/1AWRdTScsGLFNDXL14SNr7mhoDWh75PnaMcO8qZutDMw/edit?usp=sharing)
 
+## OKR
+
+| | Objectives and Key Results (OKRs) | Scores and Notes |
+|---|---|---|
+| O | Build a working AI-powered legal discovery prototype that accurately constructs a structured knowledge graph of entities. Should work on logically complex cases | 0.5 - On track, as we're able to do this for a simple Enron case. However, additional work necessary to make it more robust |
+| KR1 | Successfully ingest and process a real legal dataset across multiple document types, from PDF to email | 0.7 - Delivered, as we're able to ingest PDFs + emails from the Enron case. More work necessary to make this increasingly robust |
+| KR2 | Extract and resolve entities high accuracy across ingested documents | 0.3 - To Be Determined, as this works at a basic level. However, we've encountered errors (especially as they relate to LLM parsing) with entity resolution |
+| KR3 | Build and display a visual knowledge graph that surfaces at least contradiction | 0.5 - On Track, as we use a simple deterministic contradiction checker. However, this doesn't work with many document types, as it only handles simple cases and we miss many contradictions. Work necessary to make this more robust |
+
+## KPIs
+
+| Key Performance Indicators (KPIs) | Details | Relevant Metrics and Notes |
+|---|---|---|
+| Entity Extraction Accuracy | % of real entities correctly identified by the system | We want this to be >=80% |
+| Contradiction Detection Rate | % of known contradictions correctly flagged | Of known contradictions, we want to flag >=80% of them |
+| Document Processing Speed | Average time to ingest a batch of documents | For larger batches (> 10 doucments), we want this to be under 1 min |
+
 ## Team Member Matrix & Contact
 
 | Member | Skills | Personal Traits | Desired Growth | Weaknesses | Email (@stanford.edu) |
