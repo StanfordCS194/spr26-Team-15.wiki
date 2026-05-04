@@ -6,7 +6,7 @@ We are Brain-Troopers, a team of solid creative developers driven by a deep pass
 </p>
 
 ## Synopsis
-We are aiming to build an AWS-related product that helps customers run real-time inference via accessing state-of-the-art foundation models at low latency and cost to the user. We hope this product helps to drive further innovation in the ML/AI space to drive costs lower, improve LLM reasoning, and boost margins for our clients.
+This platform will be an AI-powered legal discovery and case strategy tool. It will ingest case files (including depositions, contracts, correspondence in the evidentiary log, motions) and constructs a structured knowledge graph of entities (like people, organizations, events), relationships between entities, and evidentiary connections. Attorneys can interact with this graph through a visual workspace where they can explore timelines, trace evidence chains, and flag contradictions across documents. Longer term vision is to receive precedent suggestions mapped to specific case facts.
 
 ## PRD Doc
 
