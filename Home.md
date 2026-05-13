@@ -16,6 +16,10 @@ This platform will be an AI-powered legal discovery and case strategy tool. It w
 
 [Current Customer Discovery Summary](https://docs.google.com/document/d/1AWRdTScsGLFNDXL14SNr7mhoDWh75PnaMcO8qZutDMw/edit?usp=sharing)
 
+## Test Plan
+
+[User Test Plan + Moderator Form](https://docs.google.com/document/d/1M3WfTWeRRrHWU4eHOjSV--0-jn5IRDsd_6X7wa8GBEE/edit?usp=sharing)
+
 ## OKR
 
 | | Objectives and Key Results (OKRs) | Scores and Notes |
