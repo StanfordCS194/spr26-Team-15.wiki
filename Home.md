@@ -20,6 +20,10 @@ This platform will be an AI-powered legal discovery and case strategy tool. It w
 
 [User Test Plan + Moderator Form](https://docs.google.com/document/d/1M3WfTWeRRrHWU4eHOjSV--0-jn5IRDsd_6X7wa8GBEE/edit?usp=sharing)
 
+# Link to Promo Video
+
+[Promo Video Link](https://drive.google.com/file/d/1N3_MP_gjFVmafeF9smdbZIhPpHTq0VES/view?usp=sharing)
+
 ## OKR
 
 | | Objectives and Key Results (OKRs) | Scores and Notes |
