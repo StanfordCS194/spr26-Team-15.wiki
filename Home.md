@@ -22,7 +22,7 @@ This platform will be an AI-powered legal discovery and case strategy tool. It w
 
 # Link to Promo Video
 
-[Promo Video Link](https://drive.google.com/file/d/1N3_MP_gjFVmafeF9smdbZIhPpHTq0VES/view?usp=sharing)
+[Promo Video Link](https://youtu.be/CgSlpm9RLSQ)
 
 ## OKR
 
